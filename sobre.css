@@ -1,0 +1,191 @@
+
+
+.container{
+    
+    margin:  10px;
+    padding:  10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    display: inline-flex;
+    text-decoration: none;
+    background-color: rgb(131, 134, 138);
+    color: white;
+
+
+    
+}
+
+
+
+
+
+.div01{
+    flex-grow: 2; /*definimos o tamanho da div de forma maior*/
+
+    width: 800px;
+
+}
+
+
+
+/*.div > img{
+    width: 50px;
+    
+
+}*/
+
+
+.div02{
+    flex-grow: 2; /*definimos o tamanho da div de forma maior*/
+    width: 200px;
+    text-align: end;  
+    
+    margin-left: 400px;
+}
+
+.div03{
+    flex-grow: 2; /*definimos o tamanho da div de forma maior*/
+    width: 50px;
+    text-align: end;   
+    margin-left: 50px;
+    margin-right: 45px;
+    
+    
+}
+
+.btn1{
+    background-color: white;
+    border-radius: 10px;
+    width: 100px;
+}
+
+
+
+
+
+h1{
+    text-align: center;
+}
+
+.Container_conteudo{
+
+    
+    margin:  10px;
+    padding:  10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    display: inline-flex;
+    margin: 10px;
+    text-align: center;
+    justify-content: center;
+    
+
+}
+
+.produto1{
+    flex-grow: 2;
+    width: 500px;
+    height: 700px;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+
+    
+}
+    
+    
+
+
+.produto1 > img{
+    width: 300px;
+    
+}
+
+.produto1 > p {
+    width: 100%;
+}
+
+button{
+    background-color: rgb(131, 134, 138);
+    border-radius: 10px;
+    width: 150px;
+    height: 50px;
+    
+    
+
+}
+
+.btn2{
+    color: white;
+}
+
+.container_rodape{
+    margin:  10px;
+    padding:  10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    display: inline-flex;
+    margin: 10px;
+    text-align: center;
+    color: white;
+    background-color: rgb(131, 134, 138);
+    
+}
+
+.rede{
+    width: 50px;
+    height: 50px;
+    
+    margin-left: 400px;
+    margin-right: 20px;
+    
+}
+
+.redex{
+    
+    width: 50px;
+    height: 50px;
+    
+    margin-left: 400px;
+    margin-right: 440px;
+
+}
+
+.map{
+    justify-content: center;
+    margin-left: 450px;
+    
+    width: 1000px;
+    height: 500px;
+    margin-bottom: 50px;
+}
+
+@media (max-width: 768px){
+    .main{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box{
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .menu{
+        display: 80%;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .menu a {
+        margin: 5px 0;
+    }
+
+    h1{
+        text-size-adjust: 70%;
+    }
+
+    .logo{
+        width: 60%;
+    }
+}
